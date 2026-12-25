@@ -89,7 +89,7 @@ function openSettings() {
   display: flex;
   align-items: center;
   gap: 10px;
-  padding: 8px 12px;
+  padding: max(8px, env(safe-area-inset-top)) 12px 8px;
 }
 
 .top-actions {

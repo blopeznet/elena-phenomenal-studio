@@ -39,6 +39,10 @@ There are no tests and no linter.
 - To add a preset, put the file under `public/presets/` and add an entry to `presets.json`. A new category also needs an entry in `categories` in `TabPresets.vue`.
 - Every push to `main` deploys to GitHub Pages through `.github/workflows/deploy.yml`.
 
+## PWA
+
+`public/manifest.webmanifest`, icons in `public/icons/` (PNG renders of `logo.svg`) and `public/sw.js` (network first, cache fallback). The `precache` plugin in `vite.config.js` fills the file list in `dist/sw.js`; the worker is registered only in production builds.
+
 ## Styling
 
 `main.js` imports only `assets/styles/kids-theme.css` (pastel unicorn theme: CSS variables, `.btn`, `.notice`, inputs; use `--line` for borders and `--ink` for text). The Fredoka font is bundled through `@fontsource/fredoka`. `src/style.css` is unused Vite template leftover.

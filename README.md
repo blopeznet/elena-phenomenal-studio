@@ -26,6 +26,15 @@ App web para que niñas y niños de 8 a 10 años dibujen y creen etiquetas, y la
 | Impresora Phomemo | Web Bluetooth, comandos ESC/POS | Chrome o Edge. No funciona en Safari de iPhone/iPad. |
 | Cámara | `getUserMedia` (linterna si el equipo la tiene) | HTTPS o `localhost`, y permiso del usuario. |
 
+## Instalar en el teléfono
+
+Abre <https://blopeznet.github.io/elena-phenomenal-studio/> y:
+
+- **Android (Chrome):** menú ⋮ › «Instalar aplicación».
+- **iPhone/iPad (Safari):** Compartir › «Añadir a pantalla de inicio». Sin impresión Bluetooth.
+
+Tras la primera visita también abre sin conexión.
+
 ## Puesta en marcha
 
 Requiere Node.js 20.19 o superior, o 22.12 o superior.
