@@ -34,3 +34,6 @@ CLAUDE.local.md
 # Otros
 coverage
 Thumbs.db
+
+# Scripts locales
+src/scripts/

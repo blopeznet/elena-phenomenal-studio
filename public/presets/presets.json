@@ -38,5 +38,1445 @@
     "category": "stamps",
     "src": "/elena-phenomenal-studio/presets/stamps/heart.svg",
     "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-animals-cat-plain",
+    "title": {
+      "es": "Gatito ",
+      "en": "Kitty"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-cat-plain.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-cat-bow",
+    "title": {
+      "es": "Gatito con lazo",
+      "en": "Bow Kitty"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-cat-bow.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-cat-crown",
+    "title": {
+      "es": "Gatito con corona",
+      "en": "Crowned Kitty"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-cat-crown.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-cat-party",
+    "title": {
+      "es": "Gatito de fiesta",
+      "en": "Party Kitty"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-cat-party.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-cat-glasses",
+    "title": {
+      "es": "Gatito con gafas",
+      "en": "Glasses Kitty"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-cat-glasses.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-cat-flower",
+    "title": {
+      "es": "Gatito con flor",
+      "en": "Flower Kitty"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-cat-flower.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-cat-bowtie",
+    "title": {
+      "es": "Gatito con pajarita",
+      "en": "Bow-tie Kitty"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-cat-bowtie.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-cat-star",
+    "title": {
+      "es": "Gatito con estrella",
+      "en": "Star Kitty"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-cat-star.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-bear-plain",
+    "title": {
+      "es": "Osito ",
+      "en": "Bear"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-bear-plain.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-bear-bow",
+    "title": {
+      "es": "Osito con lazo",
+      "en": "Bow Bear"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-bear-bow.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-bear-crown",
+    "title": {
+      "es": "Osito con corona",
+      "en": "Crowned Bear"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-bear-crown.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-bear-party",
+    "title": {
+      "es": "Osito de fiesta",
+      "en": "Party Bear"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-bear-party.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-bear-glasses",
+    "title": {
+      "es": "Osito con gafas",
+      "en": "Glasses Bear"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-bear-glasses.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-bear-flower",
+    "title": {
+      "es": "Osito con flor",
+      "en": "Flower Bear"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-bear-flower.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-bear-bowtie",
+    "title": {
+      "es": "Osito con pajarita",
+      "en": "Bow-tie Bear"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-bear-bowtie.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-bear-star",
+    "title": {
+      "es": "Osito con estrella",
+      "en": "Star Bear"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-bear-star.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-bunny-plain",
+    "title": {
+      "es": "Conejito ",
+      "en": "Bunny"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-bunny-plain.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-bunny-bow",
+    "title": {
+      "es": "Conejito con lazo",
+      "en": "Bow Bunny"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-bunny-bow.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-bunny-crown",
+    "title": {
+      "es": "Conejito con corona",
+      "en": "Crowned Bunny"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-bunny-crown.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-bunny-party",
+    "title": {
+      "es": "Conejito de fiesta",
+      "en": "Party Bunny"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-bunny-party.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-bunny-glasses",
+    "title": {
+      "es": "Conejito con gafas",
+      "en": "Glasses Bunny"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-bunny-glasses.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-bunny-flower",
+    "title": {
+      "es": "Conejito con flor",
+      "en": "Flower Bunny"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-bunny-flower.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-bunny-bowtie",
+    "title": {
+      "es": "Conejito con pajarita",
+      "en": "Bow-tie Bunny"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-bunny-bowtie.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-bunny-star",
+    "title": {
+      "es": "Conejito con estrella",
+      "en": "Star Bunny"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-bunny-star.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-pig-plain",
+    "title": {
+      "es": "Cerdito ",
+      "en": "Piggy"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-pig-plain.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-pig-bow",
+    "title": {
+      "es": "Cerdito con lazo",
+      "en": "Bow Piggy"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-pig-bow.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-pig-crown",
+    "title": {
+      "es": "Cerdito con corona",
+      "en": "Crowned Piggy"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-pig-crown.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-pig-party",
+    "title": {
+      "es": "Cerdito de fiesta",
+      "en": "Party Piggy"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-pig-party.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-pig-glasses",
+    "title": {
+      "es": "Cerdito con gafas",
+      "en": "Glasses Piggy"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-pig-glasses.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-pig-flower",
+    "title": {
+      "es": "Cerdito con flor",
+      "en": "Flower Piggy"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-pig-flower.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-pig-bowtie",
+    "title": {
+      "es": "Cerdito con pajarita",
+      "en": "Bow-tie Piggy"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-pig-bowtie.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-pig-star",
+    "title": {
+      "es": "Cerdito con estrella",
+      "en": "Star Piggy"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-pig-star.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-frog-plain",
+    "title": {
+      "es": "Ranita ",
+      "en": "Froggy"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-frog-plain.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-frog-bow",
+    "title": {
+      "es": "Ranita con lazo",
+      "en": "Bow Froggy"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-frog-bow.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-frog-crown",
+    "title": {
+      "es": "Ranita con corona",
+      "en": "Crowned Froggy"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-frog-crown.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-frog-party",
+    "title": {
+      "es": "Ranita de fiesta",
+      "en": "Party Froggy"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-frog-party.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-frog-glasses",
+    "title": {
+      "es": "Ranita con gafas",
+      "en": "Glasses Froggy"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-frog-glasses.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-frog-flower",
+    "title": {
+      "es": "Ranita con flor",
+      "en": "Flower Froggy"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-frog-flower.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-frog-bowtie",
+    "title": {
+      "es": "Ranita con pajarita",
+      "en": "Bow-tie Froggy"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-frog-bowtie.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-frog-star",
+    "title": {
+      "es": "Ranita con estrella",
+      "en": "Star Froggy"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-frog-star.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-mouse-plain",
+    "title": {
+      "es": "Ratoncito ",
+      "en": "Mouse"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-mouse-plain.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-mouse-bow",
+    "title": {
+      "es": "Ratoncito con lazo",
+      "en": "Bow Mouse"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-mouse-bow.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-mouse-crown",
+    "title": {
+      "es": "Ratoncito con corona",
+      "en": "Crowned Mouse"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-mouse-crown.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-mouse-party",
+    "title": {
+      "es": "Ratoncito de fiesta",
+      "en": "Party Mouse"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-mouse-party.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-mouse-glasses",
+    "title": {
+      "es": "Ratoncito con gafas",
+      "en": "Glasses Mouse"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-mouse-glasses.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-mouse-flower",
+    "title": {
+      "es": "Ratoncito con flor",
+      "en": "Flower Mouse"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-mouse-flower.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-mouse-bowtie",
+    "title": {
+      "es": "Ratoncito con pajarita",
+      "en": "Bow-tie Mouse"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-mouse-bowtie.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-animals-mouse-star",
+    "title": {
+      "es": "Ratoncito con estrella",
+      "en": "Star Mouse"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/gen-animals-mouse-star.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "gen-frames-solid-plain",
+    "title": {
+      "es": "Marco liso ",
+      "en": "Plain frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-solid-plain.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-solid-heart",
+    "title": {
+      "es": "Marco liso con corazón",
+      "en": "Heart Plain frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-solid-heart.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-solid-star",
+    "title": {
+      "es": "Marco liso con estrella",
+      "en": "Star Plain frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-solid-star.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-solid-flower",
+    "title": {
+      "es": "Marco liso con flor",
+      "en": "Flower Plain frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-solid-flower.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-solid-moon",
+    "title": {
+      "es": "Marco liso con luna",
+      "en": "Moon Plain frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-solid-moon.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-solid-rainbow",
+    "title": {
+      "es": "Marco liso con arcoíris",
+      "en": "Rainbow Plain frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-solid-rainbow.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-solid-sun",
+    "title": {
+      "es": "Marco liso con sol",
+      "en": "Sun Plain frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-solid-sun.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-solid-bubble",
+    "title": {
+      "es": "Marco liso con burbujas",
+      "en": "Bubble Plain frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-solid-bubble.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-dashed-plain",
+    "title": {
+      "es": "Marco de rayas ",
+      "en": "Dashed frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-dashed-plain.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-dashed-heart",
+    "title": {
+      "es": "Marco de rayas con corazón",
+      "en": "Heart Dashed frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-dashed-heart.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-dashed-star",
+    "title": {
+      "es": "Marco de rayas con estrella",
+      "en": "Star Dashed frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-dashed-star.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-dashed-flower",
+    "title": {
+      "es": "Marco de rayas con flor",
+      "en": "Flower Dashed frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-dashed-flower.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-dashed-moon",
+    "title": {
+      "es": "Marco de rayas con luna",
+      "en": "Moon Dashed frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-dashed-moon.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-dashed-rainbow",
+    "title": {
+      "es": "Marco de rayas con arcoíris",
+      "en": "Rainbow Dashed frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-dashed-rainbow.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-dashed-sun",
+    "title": {
+      "es": "Marco de rayas con sol",
+      "en": "Sun Dashed frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-dashed-sun.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-dashed-bubble",
+    "title": {
+      "es": "Marco de rayas con burbujas",
+      "en": "Bubble Dashed frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-dashed-bubble.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-dotted-plain",
+    "title": {
+      "es": "Marco de puntos ",
+      "en": "Dotted frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-dotted-plain.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-dotted-heart",
+    "title": {
+      "es": "Marco de puntos con corazón",
+      "en": "Heart Dotted frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-dotted-heart.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-dotted-star",
+    "title": {
+      "es": "Marco de puntos con estrella",
+      "en": "Star Dotted frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-dotted-star.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-dotted-flower",
+    "title": {
+      "es": "Marco de puntos con flor",
+      "en": "Flower Dotted frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-dotted-flower.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-dotted-moon",
+    "title": {
+      "es": "Marco de puntos con luna",
+      "en": "Moon Dotted frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-dotted-moon.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-dotted-rainbow",
+    "title": {
+      "es": "Marco de puntos con arcoíris",
+      "en": "Rainbow Dotted frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-dotted-rainbow.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-dotted-sun",
+    "title": {
+      "es": "Marco de puntos con sol",
+      "en": "Sun Dotted frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-dotted-sun.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-dotted-bubble",
+    "title": {
+      "es": "Marco de puntos con burbujas",
+      "en": "Bubble Dotted frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-dotted-bubble.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-double-plain",
+    "title": {
+      "es": "Marco doble ",
+      "en": "Double frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-double-plain.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-double-heart",
+    "title": {
+      "es": "Marco doble con corazón",
+      "en": "Heart Double frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-double-heart.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-double-star",
+    "title": {
+      "es": "Marco doble con estrella",
+      "en": "Star Double frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-double-star.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-double-flower",
+    "title": {
+      "es": "Marco doble con flor",
+      "en": "Flower Double frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-double-flower.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-double-moon",
+    "title": {
+      "es": "Marco doble con luna",
+      "en": "Moon Double frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-double-moon.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-double-rainbow",
+    "title": {
+      "es": "Marco doble con arcoíris",
+      "en": "Rainbow Double frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-double-rainbow.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-double-sun",
+    "title": {
+      "es": "Marco doble con sol",
+      "en": "Sun Double frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-double-sun.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-double-bubble",
+    "title": {
+      "es": "Marco doble con burbujas",
+      "en": "Bubble Double frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-double-bubble.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-scallop-plain",
+    "title": {
+      "es": "Marco festoneado ",
+      "en": "Scalloped frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-scallop-plain.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-scallop-heart",
+    "title": {
+      "es": "Marco festoneado con corazón",
+      "en": "Heart Scalloped frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-scallop-heart.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-scallop-star",
+    "title": {
+      "es": "Marco festoneado con estrella",
+      "en": "Star Scalloped frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-scallop-star.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-scallop-flower",
+    "title": {
+      "es": "Marco festoneado con flor",
+      "en": "Flower Scalloped frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-scallop-flower.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-scallop-moon",
+    "title": {
+      "es": "Marco festoneado con luna",
+      "en": "Moon Scalloped frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-scallop-moon.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-scallop-rainbow",
+    "title": {
+      "es": "Marco festoneado con arcoíris",
+      "en": "Rainbow Scalloped frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-scallop-rainbow.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-scallop-sun",
+    "title": {
+      "es": "Marco festoneado con sol",
+      "en": "Sun Scalloped frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-scallop-sun.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-scallop-bubble",
+    "title": {
+      "es": "Marco festoneado con burbujas",
+      "en": "Bubble Scalloped frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-scallop-bubble.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-zigzag-plain",
+    "title": {
+      "es": "Marco estrellado ",
+      "en": "Spiky frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-zigzag-plain.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-zigzag-heart",
+    "title": {
+      "es": "Marco estrellado con corazón",
+      "en": "Heart Spiky frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-zigzag-heart.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-zigzag-star",
+    "title": {
+      "es": "Marco estrellado con estrella",
+      "en": "Star Spiky frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-zigzag-star.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-zigzag-flower",
+    "title": {
+      "es": "Marco estrellado con flor",
+      "en": "Flower Spiky frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-zigzag-flower.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-zigzag-moon",
+    "title": {
+      "es": "Marco estrellado con luna",
+      "en": "Moon Spiky frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-zigzag-moon.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-zigzag-rainbow",
+    "title": {
+      "es": "Marco estrellado con arcoíris",
+      "en": "Rainbow Spiky frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-zigzag-rainbow.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-zigzag-sun",
+    "title": {
+      "es": "Marco estrellado con sol",
+      "en": "Sun Spiky frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-zigzag-sun.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-frames-zigzag-bubble",
+    "title": {
+      "es": "Marco estrellado con burbujas",
+      "en": "Bubble Spiky frame"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/gen-frames-zigzag-bubble.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-heart-plain",
+    "title": {
+      "es": "Corazón ",
+      "en": "Heart"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-heart-plain.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-heart-ring",
+    "title": {
+      "es": "Corazón en círculo",
+      "en": "Circled Heart"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-heart-ring.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-heart-rings",
+    "title": {
+      "es": "Corazón en doble círculo",
+      "en": "Double-ring Heart"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-heart-rings.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-heart-dots",
+    "title": {
+      "es": "Corazón con puntos",
+      "en": "Dotted Heart"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-heart-dots.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-heart-seal",
+    "title": {
+      "es": "Corazón con medalla",
+      "en": "Medal Heart"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-heart-seal.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-heart-box",
+    "title": {
+      "es": "Corazón en cuadro",
+      "en": "Boxed Heart"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-heart-box.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-heart-rays",
+    "title": {
+      "es": "Corazón brillante",
+      "en": "Shiny Heart"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-heart-rays.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-heart-echo",
+    "title": {
+      "es": "Corazón en mosaico",
+      "en": "Tiled Heart"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-heart-echo.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-star-plain",
+    "title": {
+      "es": "Estrella ",
+      "en": "Star"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-star-plain.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-star-ring",
+    "title": {
+      "es": "Estrella en círculo",
+      "en": "Circled Star"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-star-ring.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-star-rings",
+    "title": {
+      "es": "Estrella en doble círculo",
+      "en": "Double-ring Star"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-star-rings.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-star-dots",
+    "title": {
+      "es": "Estrella con puntos",
+      "en": "Dotted Star"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-star-dots.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-star-seal",
+    "title": {
+      "es": "Estrella con medalla",
+      "en": "Medal Star"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-star-seal.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-star-box",
+    "title": {
+      "es": "Estrella en cuadro",
+      "en": "Boxed Star"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-star-box.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-star-rays",
+    "title": {
+      "es": "Estrella brillante",
+      "en": "Shiny Star"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-star-rays.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-star-echo",
+    "title": {
+      "es": "Estrella en mosaico",
+      "en": "Tiled Star"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-star-echo.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-flower-plain",
+    "title": {
+      "es": "Flor ",
+      "en": "Flower"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-flower-plain.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-flower-ring",
+    "title": {
+      "es": "Flor en círculo",
+      "en": "Circled Flower"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-flower-ring.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-flower-rings",
+    "title": {
+      "es": "Flor en doble círculo",
+      "en": "Double-ring Flower"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-flower-rings.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-flower-dots",
+    "title": {
+      "es": "Flor con puntos",
+      "en": "Dotted Flower"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-flower-dots.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-flower-seal",
+    "title": {
+      "es": "Flor con medalla",
+      "en": "Medal Flower"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-flower-seal.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-flower-box",
+    "title": {
+      "es": "Flor en cuadro",
+      "en": "Boxed Flower"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-flower-box.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-flower-rays",
+    "title": {
+      "es": "Flor brillante",
+      "en": "Shiny Flower"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-flower-rays.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-flower-echo",
+    "title": {
+      "es": "Flor en mosaico",
+      "en": "Tiled Flower"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-flower-echo.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-moon-plain",
+    "title": {
+      "es": "Luna ",
+      "en": "Moon"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-moon-plain.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-moon-ring",
+    "title": {
+      "es": "Luna en círculo",
+      "en": "Circled Moon"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-moon-ring.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-moon-rings",
+    "title": {
+      "es": "Luna en doble círculo",
+      "en": "Double-ring Moon"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-moon-rings.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-moon-dots",
+    "title": {
+      "es": "Luna con puntos",
+      "en": "Dotted Moon"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-moon-dots.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-moon-seal",
+    "title": {
+      "es": "Luna con medalla",
+      "en": "Medal Moon"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-moon-seal.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-moon-box",
+    "title": {
+      "es": "Luna en cuadro",
+      "en": "Boxed Moon"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-moon-box.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-moon-rays",
+    "title": {
+      "es": "Luna brillante",
+      "en": "Shiny Moon"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-moon-rays.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-moon-echo",
+    "title": {
+      "es": "Luna en mosaico",
+      "en": "Tiled Moon"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-moon-echo.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-rainbow-plain",
+    "title": {
+      "es": "Arcoíris ",
+      "en": "Rainbow"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-rainbow-plain.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-rainbow-ring",
+    "title": {
+      "es": "Arcoíris en círculo",
+      "en": "Circled Rainbow"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-rainbow-ring.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-rainbow-rings",
+    "title": {
+      "es": "Arcoíris en doble círculo",
+      "en": "Double-ring Rainbow"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-rainbow-rings.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-rainbow-dots",
+    "title": {
+      "es": "Arcoíris con puntos",
+      "en": "Dotted Rainbow"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-rainbow-dots.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-rainbow-seal",
+    "title": {
+      "es": "Arcoíris con medalla",
+      "en": "Medal Rainbow"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-rainbow-seal.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-rainbow-box",
+    "title": {
+      "es": "Arcoíris en cuadro",
+      "en": "Boxed Rainbow"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-rainbow-box.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-rainbow-rays",
+    "title": {
+      "es": "Arcoíris brillante",
+      "en": "Shiny Rainbow"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-rainbow-rays.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-rainbow-echo",
+    "title": {
+      "es": "Arcoíris en mosaico",
+      "en": "Tiled Rainbow"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-rainbow-echo.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-sun-plain",
+    "title": {
+      "es": "Sol ",
+      "en": "Sun"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-sun-plain.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-sun-ring",
+    "title": {
+      "es": "Sol en círculo",
+      "en": "Circled Sun"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-sun-ring.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-sun-rings",
+    "title": {
+      "es": "Sol en doble círculo",
+      "en": "Double-ring Sun"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-sun-rings.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-sun-dots",
+    "title": {
+      "es": "Sol con puntos",
+      "en": "Dotted Sun"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-sun-dots.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-sun-seal",
+    "title": {
+      "es": "Sol con medalla",
+      "en": "Medal Sun"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-sun-seal.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-sun-box",
+    "title": {
+      "es": "Sol en cuadro",
+      "en": "Boxed Sun"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-sun-box.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-sun-rays",
+    "title": {
+      "es": "Sol brillante",
+      "en": "Shiny Sun"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-sun-rays.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "gen-stamps-sun-echo",
+    "title": {
+      "es": "Sol en mosaico",
+      "en": "Tiled Sun"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/gen-stamps-sun-echo.svg",
+    "defaultMode": "threshold"
   }
 ]
