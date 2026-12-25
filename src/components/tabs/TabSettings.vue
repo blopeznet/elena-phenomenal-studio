@@ -6,6 +6,7 @@ import { usePhomemo } from '../../composables/usePhomemo'
 const { state } = useLabelStore()
 const { isWebBluetoothSupported, connect, disconnect } = usePhomemo()
 
+const version = __APP_VERSION__
 const bleSupported = isWebBluetoothSupported()
 const logoSrc = `${import.meta.env.BASE_URL}logo.svg`
 const LANGS = [
@@ -22,6 +23,7 @@ const LANGS = [
       <img :src="logoSrc" alt="" class="logo" />
       <p class="name">Elena Phenomenal Studio</p>
       <p class="about">{{ t('settings.about') }}</p>
+      <p class="about">{{ t('settings.version', { v: version }) }}</p>
     </header>
 
     <div class="card">
@@ -136,7 +138,7 @@ h3,
   }
 
   .logo {
-    grid-row: span 2;
+    grid-row: span 3;
     width: 72px;
   }
 
