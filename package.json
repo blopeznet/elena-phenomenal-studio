@@ -1,0 +1,24 @@
+{
+  "name": "elena-phenomenal-studio",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/fredoka": "^6.0.0",
+    "jspdf": "^4.2.1",
+    "qrcode": "^1.5.4",
+    "vue": "^3.5.48"
+  },
+  "devDependencies": {
+    "@vitejs/devtools": "^0.9.2",
+    "@vitejs/devtools-rolldown": "^0.9.2",
+    "@vitejs/devtools-vite": "^0.9.2",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "vite": "^8.4.5"
+  }
+}

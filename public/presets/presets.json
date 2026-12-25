@@ -1,0 +1,42 @@
+[
+  {
+    "id": "pony",
+    "title": {
+      "es": "Poni mágico",
+      "en": "Magic pony"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/pony.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "cat-outline",
+    "title": {
+      "es": "Gatito para colorear",
+      "en": "Kitty to color"
+    },
+    "category": "animals",
+    "src": "/elena-phenomenal-studio/presets/animals/cat.svg",
+    "defaultMode": "lineart"
+  },
+  {
+    "id": "star-badge",
+    "title": {
+      "es": "Chapa estrella",
+      "en": "Star badge"
+    },
+    "category": "frames",
+    "src": "/elena-phenomenal-studio/presets/frames/star-badge.svg",
+    "defaultMode": "threshold"
+  },
+  {
+    "id": "heart-stamp",
+    "title": {
+      "es": "Sello corazón",
+      "en": "Heart stamp"
+    },
+    "category": "stamps",
+    "src": "/elena-phenomenal-studio/presets/stamps/heart.svg",
+    "defaultMode": "threshold"
+  }
+]

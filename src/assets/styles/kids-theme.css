@@ -1,0 +1,228 @@
+:root {
+  --bg: #fdf4ff;
+  --surface: #ffffff;
+  --ink: #3b1d60;
+  --line: #d8b4fe;
+  --accent: #c2257f;
+  --accent-2: #7c3aed;
+  --ok: #0f766e;
+  --warn: #f59e0b;
+  --radius: 999px;
+  --shadow: 0 4px 0 rgba(124, 58, 237, 0.2);
+  --rainbow: linear-gradient(90deg, #ff8fc7, #ffd36e, #8ee6c8, #8ecbff, #c4a1ff);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-size: 1.2rem;
+  touch-action: manipulation;
+  min-height: 100vh;
+  font-family: 'Fredoka', ui-rounded, system-ui, sans-serif;
+  color: var(--ink);
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 20% 30%, #fff 0 3px, transparent 4px) 0 0 / 130px 110px,
+    radial-gradient(circle at 70% 70%, #fff 0 2px, transparent 3px) 0 0 / 90px 100px,
+    linear-gradient(160deg, #bfe6ff 0%, #e6d6ff 50%, #ffd3ec 100%) fixed;
+}
+
+.tab-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 100%;
+  min-height: 0;
+  overflow: auto;
+}
+
+/* El título queda solo para lectores de pantalla: el menú ya indica la sección */
+.tab-panel h2 {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+  color: inherit;
+}
+
+input[type='text'],
+input[type='url'],
+select {
+  min-height: 64px;
+  padding: 12px 22px;
+  border: 3px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  font-size: 1.25rem;
+}
+
+input[type='checkbox'],
+input[type='range'] {
+  accent-color: var(--accent);
+}
+
+input[type='file']::file-selector-button {
+  min-height: 44px;
+  margin-right: 12px;
+  padding: 8px 16px;
+  border: 0;
+  border-radius: var(--radius);
+  background: #f3e8ff;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 4px solid var(--accent-2);
+  outline-offset: 3px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 68px;
+  padding: 10px 22px;
+  border: 3px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+  user-select: none;
+  box-shadow: var(--shadow);
+  transition: transform 0.12s ease;
+}
+
+.btn:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: none;
+}
+
+.btn .ico {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.btn.tile {
+  flex-direction: column;
+  gap: 4px;
+  min-width: 108px;
+  min-height: 100px;
+  padding: 10px 14px;
+  border-radius: 28px;
+}
+
+.btn.tile .ico {
+  font-size: 2.8rem;
+}
+
+input[type='range'] {
+  height: 48px;
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  border-color: #ffffff;
+  background: linear-gradient(135deg, var(--accent), #9d2bc4);
+  color: #ffffff;
+}
+
+.btn-secondary {
+  border-color: #ffffff;
+  background: var(--accent-2);
+  color: #ffffff;
+}
+
+.notice {
+  padding: 12px 18px;
+  border-radius: 20px;
+  background: #fff7d6;
+  border: 3px dashed var(--warn);
+  font-weight: 600;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn {
+    transition: none;
+  }
+}
+
+/* Pantallas bajas (móviles pequeños o apaisados) */
+@media (max-height: 700px) {
+  .tab-panel {
+    gap: 6px;
+  }
+
+  .btn {
+    min-height: 52px;
+    padding: 6px 12px;
+    font-size: 1rem;
+  }
+
+  .btn .ico {
+    font-size: 1.5rem;
+  }
+
+  .btn.tile {
+    min-height: 60px;
+  }
+
+  .btn.tile .ico {
+    font-size: 1.7rem;
+  }
+
+  input[type='text'],
+  input[type='url'],
+  select {
+    min-height: 48px;
+    padding: 6px 14px;
+    font-size: 1rem;
+  }
+}
+
+.round-btn {
+  flex-shrink: 0;
+  width: 56px;
+  height: 56px;
+  border: 0;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 3px 10px rgba(59, 29, 96, 0.2);
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+.round-btn[aria-pressed='true'] {
+  box-shadow: inset 0 0 0 4px var(--accent-2);
+}
+
+.round-btn:disabled {
+  opacity: 0.4;
+}
+
+@media (max-height: 500px) {
+  .round-btn {
+    width: 44px;
+    height: 44px;
+    font-size: 1.4rem;
+  }
+}
