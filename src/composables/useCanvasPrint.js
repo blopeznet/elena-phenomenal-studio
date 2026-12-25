@@ -80,10 +80,17 @@ export function useCanvasPrint() {
         ctx.drawImage(outline, -outline.width / 2, -outline.height / 2)
       } else if (layer.type === 'text') {
         ctx.fillStyle = layer.color || '#000000'
-        ctx.font = `700 ${layer.fontSize || 32}px system-ui, sans-serif`
+        const size = layer.fontSize || 32
+        // Sin indicar estilo, el texto sale en negrita
+        const weight = layer.bold === false ? 400 : 700
+        ctx.font = `${layer.italic ? 'italic ' : ''}${weight} ${size}px system-ui, sans-serif`
         ctx.textAlign = 'center'
         ctx.textBaseline = 'middle'
         ctx.fillText(layer.text || '', 0, 0)
+        if (layer.underline) {
+          const lineWidth = ctx.measureText(layer.text || '').width
+          ctx.fillRect(-lineWidth / 2, size * 0.46, lineWidth, Math.max(3, size / 12))
+        }
       } else if (layer.type === 'checklist') {
         const items = layer.items || []
         ctx.fillStyle = '#000000'

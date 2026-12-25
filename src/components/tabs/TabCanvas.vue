@@ -2,6 +2,7 @@
 import { computed, onMounted, ref, watch } from 'vue'
 import { t } from '../../i18n'
 import ColorPalette from '../ColorPalette.vue'
+import TextStyleButtons from '../TextStyleButtons.vue'
 import { useLabelStore } from '../../composables/useLabelStore'
 
 const WIDTH = 384
@@ -23,6 +24,7 @@ const tool = ref('brush')
 const color = ref('#111827')
 const brushSize = ref(10)
 const stampText = ref('')
+const textStyle = ref({ bold: true, italic: false, underline: false })
 const menu = ref('') // '' | 'tools' | 'colors' | 'stickers'
 const selectedId = ref('')
 
@@ -84,6 +86,9 @@ function syncDraft() {
         text: s.text,
         color: '#000000',
         fontSize: s.size,
+        bold: s.bold,
+        italic: s.italic,
+        underline: s.underline,
         x: s.x - s.size / 2,
         y: s.y - s.size / 2,
         width: s.size,
@@ -174,7 +179,7 @@ function onPointerUp() {
   savePaint()
 }
 
-function addSticker(text, size = 72, textColor = '#000000', kind = 'emoji') {
+function addSticker(text, size = 72, textColor = '#000000', kind = 'emoji', style = {}) {
   snapshotDrawing()
   const n = state.drawing.stickers.length % 5
   const id = `st-${Date.now()}`
@@ -183,6 +188,7 @@ function addSticker(text, size = 72, textColor = '#000000', kind = 'emoji') {
     text,
     size,
     kind,
+    ...style,
     color: textColor,
     x: WIDTH / 2 + (n - 2) * 36,
     y: HEIGHT / 2 + (n - 2) * 36,
@@ -194,7 +200,7 @@ function addSticker(text, size = 72, textColor = '#000000', kind = 'emoji') {
 function addText() {
   const clean = stampText.value.trim()
   if (!clean) return
-  addSticker(clean, 40, color.value, 'text')
+  addSticker(clean, 40, color.value, 'text', textStyle.value)
   stampText.value = ''
 }
 
@@ -310,6 +316,9 @@ onMounted(() => {
             top: `${(s.y / HEIGHT) * 100}%`,
             fontSize: `${(s.size / WIDTH) * 100}cqw`,
             color: s.color,
+            fontWeight: s.bold === false ? 400 : 700,
+            fontStyle: s.italic ? 'italic' : 'normal',
+            textDecoration: s.underline ? 'underline' : 'none',
           }"
           @pointerdown.stop="grabSticker($event, s)"
           @pointermove="dragSticker"
@@ -380,6 +389,7 @@ onMounted(() => {
               🔤
             </button>
           </div>
+          <TextStyleButtons v-model="textStyle" class="style-row" />
         </template>
       </div>
 
@@ -551,6 +561,10 @@ onMounted(() => {
 .text-row {
   display: flex;
   gap: 8px;
+  margin-top: 8px;
+}
+
+.style-row {
   margin-top: 8px;
 }
 

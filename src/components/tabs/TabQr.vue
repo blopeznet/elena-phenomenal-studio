@@ -3,12 +3,14 @@ import { t } from '../../i18n'
 import { ref, watch } from 'vue'
 import QRCode from 'qrcode'
 import { useLabelStore } from '../../composables/useLabelStore'
+import TextStyleButtons from '../TextStyleButtons.vue'
 
 const { setLayers } = useLabelStore()
 
 const labelText = ref('Elena')
 const qrValue = ref('https://example.com/elena')
 const fontSize = ref(42)
+const textStyle = ref({ bold: true, italic: false, underline: false })
 const qrDataUrl = ref('')
 const statusMsg = ref('')
 
@@ -23,6 +25,7 @@ async function buildQrLayer() {
       text: cleanText,
       fontSize: fontSize.value,
       color: '#000000',
+      ...textStyle.value,
       x: 0,
       y: 12,
       width: 384,
@@ -53,7 +56,7 @@ async function buildQrLayer() {
   setLayers(layers, 'qr')
 }
 
-watch([labelText, qrValue, fontSize], buildQrLayer, { immediate: true })
+watch([labelText, qrValue, fontSize, textStyle], buildQrLayer, { immediate: true })
 </script>
 
 <template>
@@ -112,8 +115,17 @@ watch([labelText, qrValue, fontSize], buildQrLayer, { immediate: true })
       </div>
     </div>
 
+    <TextStyleButtons v-model="textStyle" />
+
     <div class="card-preview">
-      <p class="preview-title">{{ labelText || t('qr.empty') }}</p>
+      <p
+        class="preview-title"
+        :style="{
+          fontWeight: textStyle.bold ? 900 : 400,
+          fontStyle: textStyle.italic ? 'italic' : 'normal',
+          textDecoration: textStyle.underline ? 'underline' : 'none',
+        }"
+      >{{ labelText || t('qr.empty') }}</p>
       <img v-if="qrDataUrl" :src="qrDataUrl" :alt="t('qr.alt')" class="qr-img" />
     </div>
 
@@ -185,11 +197,12 @@ watch([labelText, qrValue, fontSize], buildQrLayer, { immediate: true })
   .tab-panel {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    grid-template-rows: repeat(3, auto) 1fr;
+    grid-template-rows: repeat(4, auto) 1fr;
     column-gap: 10px;
   }
 
-  .tab-panel > .field {
+  .tab-panel > .field,
+  .tab-panel > .text-styles {
     grid-column: 1;
   }
 
